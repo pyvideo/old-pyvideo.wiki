@@ -39,7 +39,29 @@ If the video has audio/video issues, I add something like this to the bottom of 
        then is fine after that]
     </p>
 
-For tags, blip.tv adds a bunch of silly tags which I remove.  I'll add a tag for the conference, then a tag for the conference plus year (ex. *pycon*, *pycon2011*), then I try to add tags that cover what the presenter is talking about.  It's definitely worth looking at existing videos on the site for examples.  Here's a list of tags I use:
+For tags, blip.tv adds a bunch of silly tags which I remove.  I'll add a tag for the conference, then a tag for the conference plus year (ex. *pycon*, *pycon2011*), then I try to add tags that cover what the presenter is talking about.  It's definitely worth looking at existing videos on the site for examples.  
+
+   **Note:**
+
+   The user for PyCon videos should be set to "PyCon".
+
+
+Non-conference videos
+---------------------
+
+I try to structure things like the conference videos.  I usually have to watch some portion of the video to write a decent description.
+
+It's not uncommon for me to have to figure out how to spell the presenter's name and I do this by reading the slides, copious Google searches, and some luck.
+
+If the video is from a Python user group, the category gets set to that group.
+
+Tags work the same way as the conference video.
+
+
+Tags
+----
+
+Here's a list of tags I use:
 
 * *community* for community groups, community building, ...
 * *core* for python vm/language core material
