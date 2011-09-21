@@ -1,7 +1,10 @@
 Universal Subtitles
 ===================
 
-This page covers using Universal Subtitles in Python Miro Community.  At present, we're tentatively adding support and not going whole-hog.  This is for a few reasons:
+This page covers using Universal Subtitles in Python Miro Community.  At present, we're tentatively adding support and not going whole-hog.
+
+Why this is a pain in the ass
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1. Universal Subtitles has a javascript thingy that will detect video on the page and 
    automatically wrap it.  This doesn't work for blip.tv videos (but may in the future).
@@ -20,8 +23,21 @@ This page covers using Universal Subtitles in Python Miro Community.  At present
            })
        </script>
 
+4. Best way to do this is with HTML5 video.  For the last year, over 80% of the users are using 
+   Firefox and Chrome.  So we're going to use Ogg Theora for the video format.  That does present
+   a problem for people not using these browsers, but I can't figure out a solution that works for
+   everyone given the heavy restraints I have.
 
-How we do it:
+
+Resources
+~~~~~~~~~
+
+* `Universal Subtitles <http://www.universalsubtitles.org/>`_
+* `Universal Subtitles API Documentation <http://www.universalsubtitles.org/api/1.0/documentation/>`_
+
+
+How we do it
+~~~~~~~~~~~~
 
 1. Will wrote a CGI script that pulls the blip.tv feed and "converts" it to something that
    Miro Community is happier with, puts the data in the right places, and automatically
@@ -30,18 +46,22 @@ How we do it:
 2. This script is added as a source in Miro Community.
 
 
-Complexities:
+Complexities
+~~~~~~~~~~~~
 
 1. Blip.tv's RSS feed maxes out at 100.  If there are more than 100 videos in the feed 
    from a single conference, then it only shows the latest 100.  Thus, if PMC has bad 
-   timing, we have to add videos by hand.
+   timing, we have to add videos by hand.  Srsly.
 
 2. If Universal Subtitles ever changes the embed code, we have to fix every video on PMC 
    that uses it by hand.  This can only be done in the Bulk Edit screen and by hand.  We 
    really need to implement an API for MC so that we can do this programmatically.
 
 
-To do:
+To do
+~~~~~
+
+FIXME - These need to get converted to Issues in the tracker.
 
 1. The script should be fixed to be more general (i.e. take any blip.tv feed rather than
    have the feed hard-coded).
