@@ -10,3 +10,5 @@ Projects
 --------
 
 * [[universalsubtitles]] - project documentation for integrating Universal Subtitles into PMC
+
+* [[meeting agendas]]
