@@ -41,4 +41,5 @@ This will track nebulous areas that we want to work on that have not graduated t
 * What are the anti-requirements--things we're specifically not going to deal with?
 * What's the minimum viable first version?
 * What are anti-patterns to avoid?
+    * going overboard with wiki gardening
     * upfront issue proliferation. avoid spending inordinate amount of time on issue bookkeeping or "gardening".
