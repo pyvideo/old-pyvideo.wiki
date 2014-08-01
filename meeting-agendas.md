@@ -18,7 +18,8 @@ This will track things that are actively being worked on. We will use a wiki for
 
 This will track nebulous areas that we want to work on that have not graduated to being "on deck"
 
-* community-sourced metadata fixing
+* community-sourced contributions
+    * metadata fixing
 * curated playlists: Building whatever infrastructure we need to create a
   "Learn Python in 5 videos" list or a "Learn Django in 5 videos" list or a
   "How to be a solid engineer" list. There's a lot of value to those lists.
@@ -29,7 +30,9 @@ This will track nebulous areas that we want to work on that have not graduated t
 * reduce administration pain: This can be grouped in to different types of administration
     * project management administration
     * curation administration
+        * make it easier to have "official admins", not just community contributors
     * OPs administration
+        * avoid folkloric knowledge of how to fix things, what needs fixing, etc.
 
 ## Things to keep in mind
 
