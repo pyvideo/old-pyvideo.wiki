@@ -20,6 +20,8 @@ This will track nebulous areas that we want to work on that have not graduated t
 
 * community-sourced contributions
     * metadata fixing
+    * make a view that presents videos that need fixed metadata, e.g. everything with no speakers attached
+    * make it easy to recruit contributors for a video to do things like subtitles?
 * curated playlists: Building whatever infrastructure we need to create a
   "Learn Python in 5 videos" list or a "Learn Django in 5 videos" list or a
   "How to be a solid engineer" list. There's a lot of value to those lists.
@@ -31,8 +33,13 @@ This will track nebulous areas that we want to work on that have not graduated t
     * project management administration
     * curation administration
         * make it easier to have "official admins", not just community contributors
+        * make admin views that make it easier to go through different types of clean-up tasks, e.g. find all videos with no speakers.
+        * make admin view experience that allows "in context" editing rather than jumping between display view and django admin view
     * OPs administration
         * avoid folkloric knowledge of how to fix things, what needs fixing, etc.
+        * automate tasks to make setup deterministic. this will also avoid folkloric practice.
+        * set up logging and monitoring system so that we get alerts when appropriate and so that
+          we can have an information dashboard
 
 ## Things to keep in mind
 
@@ -43,3 +50,4 @@ This will track nebulous areas that we want to work on that have not graduated t
 * What are anti-patterns to avoid?
     * going overboard with wiki gardening
     * upfront issue proliferation. avoid spending inordinate amount of time on issue bookkeeping or "gardening".
+    * overkill on ops. we aren't deploying scads of services to scads of boxees.
