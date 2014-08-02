@@ -33,7 +33,7 @@ This will track nebulous areas that we want to work on that have not graduated t
     * project management administration
     * curation administration
         * make it easier to have "official admins", not just community contributors
-        * make admin views that make it easier to go through different types of clean-up tasks, e.g. find all videos with no speakers.
+        * make admin views that make it easier to go through different types of clean-up tasks, e.g. find all videos with no speakers, normalizing names, ...
         * make admin view experience that allows "in context" editing rather than jumping between display view and django admin view
     * OPs administration
         * avoid folkloric knowledge of how to fix things, what needs fixing, etc.
