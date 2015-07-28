@@ -1,19 +1,30 @@
-I want to put together a friendly page with deeper and deeper levels of details for people who want to suggest videos. The basic level will be what we have on the current form. If someone is a developer who knows how to put together machine readable information, then I'd also like helpful information for them.
+If you are a conference organizer/volunteer and want to have your videos posted to pyvideo.org, here are some guidelines. In general, we like if you can provide us with machine readable information linking metadata to the videos.
 
-Here is a sorry excuse for an explanation I emailed to someone once:
+For each talk we want:
 
-> Here is a TLDR for python devs,
-> 
-> The quickest way to get things listed is to give me a big wad of json that I can review and submit to pyvideo.org. Pyvideo.org is a richard instance.  Steve can talk to the api. For details look here. http://steve.readthedocs.org/en/latest/index.html
-> 
-> Long stuff
-> 
-> Sometimes api friendly information isn't available, and I can handle this in declining graceful ways.
-> 
-> For an example of how I handled PyCon AU this year. https://github.com/willkg/pyvideo/issues/71 They were able to give me machine readable schedule data along with a cross index to youtube urls and ogv urls. I got them posted relatively quickly.
-> 
-> EuroPython 2014 took a little bit longer because I didn't have the cross index to youtube urls or ogv files. I wrote some code that made a best guess based on the youtube titles and the titles in the schedule. That required more manual fixing. This was less graceful than PyCon AU and took longer. If you are curious the nitty gritty details are here https://github.com/willkg/pyvideo/issues/68
-> 
-> Really nice-to-haves
-> 
-> Is someone transcribing talks this year? It would be neat if you get the transcriptions on amara, since we overlay amara on the videos we list.
+* a url to where the video is posted
+* a list of speaker(s)
+* a lengthy description with markdown allowed.
+* (optional but nice to have) a short summary that will look good on a page listing all the videos in the conference. markdown not allowed.
+* (optional but nice to have) a url to video files so that we can archive them on archive.org.
+* (optional optional but nice to have) related urls such as repos, slides, transcripts, etc.
+* (optional) tags
+
+If you don't have all of the above, that is okay, but things will take longer.
+
+For conferences, unless Carl or Ryan is recording an event, we scrape youtube for the metadata. If you are a conference organizer responsible for how videos are uploaded to youtube, we can handle things quickly if you have a well structured description that contains the above information. For example, in the youtube description you could put
+
+> Title: put the real title in the description. When people upload videos they often label the youtube video with the conference and speaker names, this is okay for youtube, but then I'll need to clean up the titles by hand and they are usually not well formed enough to parse automatically.
+>
+> Speaker:
+>   * speaker one
+>   * speaker two
+>
+> Summary: (optional)
+>
+> A short summary that will look good in list next to a talk thumbnail. This isn't added often, and I'll often just use the description.
+>
+> Description:
+>
+> a lengthy description of the talk. When this isn't provided I'll try to scrape the conference website. This makes things take longer.
+>
