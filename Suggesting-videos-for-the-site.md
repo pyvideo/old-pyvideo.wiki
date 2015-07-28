@@ -1,6 +1,6 @@
 If you are a conference organizer/volunteer and want to have your videos posted to pyvideo.org, here are some guidelines. In general, we like if you can provide us with machine readable information linking metadata to the videos.
 
-For each talk we want:
+## Information we'd like per talk
 
 * a url to where the video is posted
 * a list of speaker(s)
@@ -11,6 +11,8 @@ For each talk we want:
 * (optional) tags
 
 If you don't have all of the above, that is okay, but things will take longer.
+
+## Information that would be nice to have in Youtube descriptions
 
 For conferences, unless Carl or Ryan is recording an event, we scrape youtube for the metadata. If you are a conference organizer responsible for how videos are uploaded to youtube, we can handle things quickly if you have a well structured description that contains the above information. For example, in the youtube description you could put
 
@@ -29,7 +31,7 @@ For conferences, unless Carl or Ryan is recording an event, we scrape youtube fo
 > a lengthy description of the talk. When this isn't provided I'll try to scrape the conference website. This makes things take longer.
 >
 
-For advanced users
+## For advanced users
 
 We use a tool called [steve](https://github.com/pyvideo/steve) for scraping information and pushing it to pyvideo. A typical workflow involves
 * running steve-cmd to scrape a youtube channel,
