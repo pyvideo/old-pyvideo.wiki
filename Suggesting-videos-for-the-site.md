@@ -2,9 +2,9 @@ If you are a conference organizer/volunteer and want to have your videos posted 
 
 ## Videos
 
-* We prefer videos released with free licenses [definition](http://freedomdefined.org/Definition).
 * We'd like to have one video per talk. We understand that this is hard to do for lightning talk sessions, so don't fret.
-* We'd like to provide persistent links to downloadable files. Suggestions: (Internet Archive)[https://archive.org/], [Wikimedia Commons](https://commons.wikimedia.org/wiki/Commons:Project_scope#Must_be_freely_licensed_or_public_domain)
+* We prefer videos released with free licenses ([definition](http://freedomdefined.org/Definition)).
+* We'd like to provide persistent links to downloadable files. archiving suggestions: (Internet Archive)[https://archive.org/], [Wikimedia Commons](https://commons.wikimedia.org/wiki/Commons:Project_scope#Must_be_freely_licensed_or_public_domain)
 
 
 ## Information we'd like per talk
