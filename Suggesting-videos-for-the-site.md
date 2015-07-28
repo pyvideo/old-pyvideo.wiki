@@ -28,3 +28,11 @@ For conferences, unless Carl or Ryan is recording an event, we scrape youtube fo
 >
 > a lengthy description of the talk. When this isn't provided I'll try to scrape the conference website. This makes things take longer.
 >
+
+For advanced users
+
+We use a tool called [steve](https://github.com/pyvideo/steve) for scraping information and pushing it to pyvideo. A typical workflow involves
+* running steve-cmd to scrape a youtube channel,
+* cleaning up the resulting json data,
+* then pushing it to pyvideo.
+If this makes sense to you, take a look at how steve uses the richard api. If you can give us directory of richard api-compliant json files per each video, that would be excellent.
