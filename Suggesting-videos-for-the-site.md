@@ -1,10 +1,18 @@
 If you are a conference organizer/volunteer and want to have your videos posted to pyvideo.org, here are some guidelines. In general, we like if you can provide us with machine readable information linking metadata to the videos.
 
+## Videos
+
+* We prefer videos released with free licenses [definition](http://freedomdefined.org/Definition).
+* We'd like to have one video per talk. We understand that this is hard to do for lightning talk sessions, so don't fret.
+* We'd like to provide persistent links to downloadable files. Suggestions: (Internet Archive)[https://archive.org/], [Wikimedia Commons](https://commons.wikimedia.org/wiki/Commons:Project_scope#Must_be_freely_licensed_or_public_domain)
+
+
 ## Information we'd like per talk
 
 * a url to where the video is posted
 * a list of speaker(s)
 * a lengthy description with markdown allowed.
+* license information
 * (optional but nice to have) a short summary that will look good on a page listing all the videos in the conference. markdown not allowed.
 * (optional but nice to have) a url to video files so that we can archive them on archive.org.
 * (optional optional but nice to have) related urls such as repos, slides, transcripts, etc.
