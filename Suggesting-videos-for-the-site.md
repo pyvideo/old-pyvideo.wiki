@@ -45,6 +45,6 @@ We use a tool called [steve](https://github.com/pyvideo/steve) for scraping info
 * running steve-cmd to scrape a youtube channel,
 * cleaning up the resulting json data,
 * then pushing it to pyvideo.
-If this makes sense to you, take a look at how steve uses the richard api. If you can give us directory of richard api-compliant json files per each video, that would be excellent.
+If this makes sense to you, take a look at how steve uses the richard api. If you can give us a directory of [richard api-compliant](http://richard.readthedocs.org/en/latest/admin/api.html#videos) json files per each video, that would be excellent.
 
-Richard's video api is described [here](http://richard.readthedocs.org/en/latest/admin/api.html#videos)
+For more about richard see http://richard.readthedocs.org
