@@ -46,3 +46,5 @@ We use a tool called [steve](https://github.com/pyvideo/steve) for scraping info
 * cleaning up the resulting json data,
 * then pushing it to pyvideo.
 If this makes sense to you, take a look at how steve uses the richard api. If you can give us directory of richard api-compliant json files per each video, that would be excellent.
+
+Richard's video api is described [here](http://richard.readthedocs.org/en/latest/admin/api.html#videos)
