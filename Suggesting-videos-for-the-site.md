@@ -1,4 +1,4 @@
-If you are a conference organizer/volunteer and want to have your videos posted to pyvideo.org, here are some guidelines. In general, we like if you can provide us with machine readable information linking metadata to the videos.
+If you are a conference organizer/volunteer and want to have your videos posted to pyvideo.org, here are some guidelines. In general, we like if you can provide us with machine readable information linking metadata to the videos. We do not get machine readable information in practice, so here are some guidelines.
 
 ## Videos
 
